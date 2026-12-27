@@ -1,7 +1,21 @@
 # Invoice Maker
 
-Free invoice tool — create, save, and export invoices in the browser.
+A free invoice tool that runs entirely in the browser: create, save, and export invoices with no server and no build step.
 
-Live: https://jasethepeople.github.io/invoice-maker/
+## What's inside
 
-Static build of the Invoice Maker SaaS app. No build step: open `index.html`.
+- `index.html` — the page.
+- `app.js` — the application logic.
+- `style.css` — the styles.
+
+## Tech
+
+Plain HTML, CSS, and JavaScript.
+
+## Run
+
+Open `index.html` in a browser. A live version is published at https://jasethepeople.github.io/invoice-maker/
+
+## Status
+
+Working static build of the Invoice Maker app.
